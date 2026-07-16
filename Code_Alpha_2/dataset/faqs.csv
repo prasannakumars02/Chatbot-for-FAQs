@@ -1,0 +1,13 @@
+question,answer,category
+What is this project?,This is an AI-powered FAQ chatbot that uses NLP and cosine similarity to answer common questions,General
+How do I log in?,Enter your registered email and password on the login screen,Authentication
+How do I register?,Use the registration form to create a new account,Authentication
+How do I reset my password?,Use the forgot password option and follow the recovery steps,Authentication
+Can I export chat history?,Yes. Chat history can be exported to PDF, Excel, or Word,Reports
+How do I add a new FAQ?,Open FAQ Management and use the add FAQ form,FAQ Management
+Can I edit an existing FAQ?,Yes. Select a FAQ entry and update the question, answer, or category,FAQ Management
+How does the chatbot find answers?,It preprocesses the question and compares it with stored FAQs using TF-IDF and cosine similarity,NLP
+What happens if confidence is low?,The chatbot shows the best available match and a confidence score,Chatbot
+Can I view previous chats?,Yes. The Chat History page shows previous conversations,History
+Does the app support dark mode?,Yes. You can switch between light and dark themes in Settings,Settings
+Can administrators manage users?,Yes. The Admin Panel includes user management and statistics,Admin
